@@ -7,7 +7,7 @@ This is a very simple Deno JS script to convert the cookies you can copy/paste f
 
 ### Usage
 ```
-& .\deno.exe run --allow-read --allow-write .\cookies.deno.js C:\temp\cookies.txt
+& .\deno.exe run --allow-read --allow-write .\convert-cookies.js C:\temp\cookies.txt
 & .\yt-dlp.exe --config-location .\yt-dlp.conf https://www.youtube.com/watch?v=dQw4w9WgXcQ --cookies C:\temp\cookies.txt
 ```
 ### Reference/Inspiration  
