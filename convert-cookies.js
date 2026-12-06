@@ -1,6 +1,6 @@
 let output = `# Netscape HTTP Cookie File
-# http://www.netscape.com/newsref/std/cookie_spec.html
-# This file can grant access to your account. Don't share it with anyone!\n`;
+# This file can grant access to your account. Don't share it with anyone!
+# https://en.wikipedia.org/wiki/HTTP_cookie#Cookie_theft_and_session_hijacking\n`;
 
 const content = await Deno.readTextFile(Deno.args[0]);
 const cookies = content.split('\n');
