@@ -1,6 +1,6 @@
 let output = `# Netscape HTTP Cookie File
 # http://www.netscape.com/newsref/std/cookie_spec.html
-# This file grants access to your YouTube account. Don't share it with anyone!\n`;
+# This file can grant access to your account. Don't share it with anyone!\n`;
 
 const content = await Deno.readTextFile(Deno.args[0]);
 const cookies = content.split('\n');
